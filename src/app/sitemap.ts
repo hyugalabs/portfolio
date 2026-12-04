@@ -9,6 +9,7 @@ const pages = [
   { path: "/components", lastModified: "2026-10-10" },
   { path: "/services", lastModified: "2026-10-10" },
   { path: "/contact", lastModified: "2026-10-10" },
+  { path: "/prompts/editor", lastModified: "2026-12-04" },
   { path: "/about", lastModified: "2026-10-10" },
   { path: "/privacy", lastModified: "2026-10-10" },
   { path: "/terms", lastModified: "2026-10-10" },
